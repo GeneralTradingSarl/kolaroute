@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://kolaroute.vercel.app"><img src="images/banniere.webp" alt="Kolaroute marketplace on desktop and phone" width="100%"></a>
+  <a href="https://kolaroute.netlify.app"><img src="images/banniere.webp" alt="Kolaroute marketplace on desktop and phone" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://kolaroute.vercel.app/connexion#demo"><img src="https://img.shields.io/badge/live_demo-open-ea580c" alt="Open the live demo"></a>
-  <a href="https://kolaroute.vercel.app/ecommerce-developer"><img src="https://img.shields.io/badge/Stripe-custom_integration-635bff?logo=stripe&logoColor=white" alt="Custom Stripe integration"></a>
+  <a href="https://kolaroute.netlify.app/connexion#demo"><img src="https://img.shields.io/badge/live_demo-open-ea580c" alt="Open the live demo"></a>
+  <a href="https://kolaroute.netlify.app/ecommerce-developer"><img src="https://img.shields.io/badge/Stripe-custom_integration-635bff?logo=stripe&logoColor=white" alt="Custom Stripe integration"></a>
   <img src="https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs" alt="Next.js 16">
   <img src="https://img.shields.io/badge/automated_checks-914-16a34a" alt="914 automated checks">
 </p>
@@ -13,9 +13,9 @@
 
 On one product page, a buyer compares the shop next door (in stock, delivered today) with the factory abroad (cheaper, weeks away), sees the full landed cost before paying, and is protected by escrow. Sellers, couriers and administrators each have their own workspace, on desktop and on phone.
 
-**[Open the live demo](https://kolaroute.vercel.app/connexion#demo)** and enter as buyer, seller, courier or admin in one click, no password. Shops and products are fictional, and the data is reset every night.
+**[Open the live demo](https://kolaroute.netlify.app/connexion#demo)** and enter as buyer, seller, courier or admin in one click, no password. Shops and products are fictional, and the data is reset every night.
 
-**[Hire me for a similar project](https://kolaroute.vercel.app/ecommerce-developer)** · [Case study](https://kolaroute.vercel.app/case-study) · [En français](#en-français)
+**[Hire me for a similar project](https://kolaroute.netlify.app/ecommerce-developer)** · [Case study](https://kolaroute.netlify.app/case-study) · [En français](#en-français)
 
 <table>
   <tr>
@@ -134,9 +134,9 @@ I work remotely, in English and French, with clients in the United States, Europ
 
 La démo encaisse en mobile money par FedaPay. Pour votre version, je branche Stripe, Stripe Connect ou votre prestataire actuel, selon le pays où vous vendez.
 
-- **[Démo en ligne](https://kolaroute.vercel.app/connexion#demo)** : entrez comme acheteur, vendeur, livreur ou administrateur en un clic.
-- **[Mes services](https://kolaroute.vercel.app/developpeur-ecommerce)** : intégration Stripe sur mesure, boutiques, places de marché.
-- **[Étude de cas](https://kolaroute.vercel.app/etude-de-cas)**.
+- **[Démo en ligne](https://kolaroute.netlify.app/connexion#demo)** : entrez comme acheteur, vendeur, livreur ou administrateur en un clic.
+- **[Mes services](https://kolaroute.netlify.app/developpeur-ecommerce)** : intégration Stripe sur mesure, boutiques, places de marché.
+- **[Étude de cas](https://kolaroute.netlify.app/etude-de-cas)**.
 
 Le code source est privé. Écrivez-moi pour une présentation, une licence ou un projet : [e-mail](mailto:general.trading.bot.2025@gmail.com) ou [Telegram](https://t.me/botaccount77).
 
